@@ -6,7 +6,6 @@ Game::Game() {
     InitWindow(wWidth, wHeight, wTitle);
     SetTargetFPS(60);
 
-    player = std::make_unique<Player>();
     song = std::make_unique<Song>();
 }
 
@@ -21,9 +20,8 @@ void Game::Draw() {
     BeginDrawing();
 
         ClearBackground(RAYWHITE);
-        
+
         song->Draw();
-        player->Draw();
     
     EndDrawing();
 }
