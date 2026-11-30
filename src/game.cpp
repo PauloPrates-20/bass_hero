@@ -20,6 +20,8 @@ void Game::Loop() {
 void Game::Draw() {
     BeginDrawing();
 
+        ClearBackground(RAYWHITE);
+        
         song->Draw();
         player->Draw();
     

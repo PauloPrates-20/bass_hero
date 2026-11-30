@@ -8,6 +8,6 @@ public:
     void Draw();
     void Update();
 
-    float y, speed;
+    float x, y, speed;
     KeyboardKey key;
 };
