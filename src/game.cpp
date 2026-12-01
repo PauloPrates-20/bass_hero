@@ -47,7 +47,7 @@ void Game::DrawScore() {
     Vector2 textSize = MeasureTextEx(font, text, fontSize, spacing);
 
     float x = (wWidth - textSize.x)/2;
-    float y = (40 + textSize.y)/2;
+    float y = (40 - textSize.y)/2;
 
     DrawTextEx(font, text, {x, y}, fontSize, spacing, BLACK);
 }
@@ -79,6 +79,6 @@ void Game::Update() {
             areas[i].color.a = 127;
         }
     }
-    
+
     score -= song->Update();
 }
