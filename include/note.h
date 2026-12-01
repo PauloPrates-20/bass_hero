@@ -5,13 +5,12 @@
 
 class Note {
 public:
-    Note(int _beat, float _speed, BassString _string);
+    Note(float _beat, float _speed, BassString _string);
     void Draw();
     void Update();
 
     BassString string;
-    float speed;
-    int beat;
+    float speed, beat;
     Rectangle bounds;
     Color tint;
 };

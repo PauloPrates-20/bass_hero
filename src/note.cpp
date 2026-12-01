@@ -1,7 +1,7 @@
 #include "note.h"
 #include "defs.h"
 
-Note::Note(int _beat, float _speed, BassString _string)
+Note::Note(float _beat, float _speed, BassString _string)
     : beat(_beat), speed(_speed), string(_string)
 {
     float padding = noteWidth*0.2f;
