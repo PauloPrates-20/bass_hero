@@ -6,11 +6,12 @@ Game::Game() {
     InitWindow(wWidth, wHeight, wTitle);
     SetTargetFPS(60);
 
+    InitAudioDevice();
     song = std::make_unique<Song>();
 }
 
 void Game::Loop() {
-    // song->Play();
+    song->Play();
     
     while(!WindowShouldClose()) {
         Update();

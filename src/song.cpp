@@ -3,6 +3,8 @@
 Song::Song()
     : beat(0)
 {
+    audio = LoadMusicStream("assets/song.mp3");
+
     notes.push_back(Note(0, 2, STRING_E));
     notes.push_back(Note(0, 2, STRING_A));
     notes.push_back(Note(0, 2, STRING_D));
@@ -10,6 +12,8 @@ Song::Song()
 }
 
 void Song::Update() {
+    UpdateMusicStream(audio);
+    
     for(auto &note : notes) {
         note.Update();
     }
@@ -19,4 +23,8 @@ void Song::Draw() {
     for(auto &note : notes) {
         note.Draw();
     }
+}
+
+void Song::Play() {
+    PlayMusicStream(audio);
 }
