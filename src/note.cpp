@@ -29,7 +29,7 @@ Note::Note(int _beat, float _duration, BassString string)
 }
 
 void Note::Draw() {
-    const float padding = noteWidth*0.1f;
+    const float padding = noteWidth*0.2f;
     DrawRectangle(x*noteWidth + padding/2, y, noteWidth - padding, noteWidth, tint);
 }
 
