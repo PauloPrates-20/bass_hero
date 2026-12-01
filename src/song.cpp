@@ -5,6 +5,7 @@ Song::Song()
 {
     float speed = 2.0f;
     audio = LoadMusicStream("assets/song.mp3");
+    audio.looping = false;
 
     notes[STRING_E].emplace_back(0, speed, STRING_E);
     notes[STRING_A].emplace_back(2, speed, STRING_A);
