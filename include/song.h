@@ -11,9 +11,9 @@ public:
     int Update();
     bool Hit(BassString string, Rectangle area);
     void Draw();
+    Music audio;
 
 private:
     int beat, bpm;
     std::deque<Note> notes[STRING_COUNT];
-    Music audio;
 };

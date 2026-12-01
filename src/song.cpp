@@ -1,9 +1,11 @@
 #include "song.h"
 
 Song::Song()
-    : beat(0)
+    : beat(0), bpm(75)
 {
-    float speed = 2.0f;
+    float secondsPerBeat = 60.f/bpm;
+    float framesPerBeat = secondsPerBeat * 60.0f;
+    float speed = (wHeight - noteWidth)/framesPerBeat;
     audio = LoadMusicStream("assets/song.mp3");
     audio.looping = false;
 
@@ -14,7 +16,9 @@ Song::Song()
 }
 
 int Song::Update() {
-    UpdateMusicStream(audio);
+    if(IsMusicStreamPlaying(audio)) {
+        UpdateMusicStream(audio);
+    }
 
     int missed = 0;
     for(auto &queue : notes) {

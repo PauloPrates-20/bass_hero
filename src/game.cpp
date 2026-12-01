@@ -30,7 +30,9 @@ Game::Game()
 }
 
 void Game::Loop() {
-    song->Play();
+    if(GetTime() >= 1.0f && IsMusicStreamPlaying(song->audio)) {
+        song->Play();
+    }
     
     while(!WindowShouldClose()) {
         Update();
@@ -56,7 +58,7 @@ void Game::Draw() {
     BeginDrawing();
 
         ClearBackground(RAYWHITE);
-
+        // DrawFPS(0,0);
         for(auto &area : areas) {
             DrawRectangleRec(area.rec, area.color);
         }
