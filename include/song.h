@@ -1,7 +1,6 @@
 #pragma once
 
 #include <raylib.h>
-#include <array>
 #include <deque>
 #include "defs.h"
 #include "note.h"
@@ -14,6 +13,6 @@ public:
 
 private:
     int beat, bpm;
-    std::array<std::deque<Note>, STRING_COUNT> notes;
+    std::deque<Note> notes[STRING_COUNT];
     Music audio;
 };

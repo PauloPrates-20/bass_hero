@@ -2,11 +2,14 @@
 #include "defs.h"
 #include <raylib.h>
 
-Game::Game() {
+Game::Game()
+    : score(0)
+{
     InitWindow(wWidth, wHeight, wTitle);
     SetTargetFPS(60);
 
     InitAudioDevice();
+
     song = std::make_unique<Song>();
 
     // Note areas
@@ -35,6 +38,20 @@ void Game::Loop() {
     }
 }
 
+void Game::DrawScore() {
+    const char *text = TextFormat("%d", score);
+    float fontSize = 40.0f;
+    float spacing = 1.0f;
+    Font font = GetFontDefault();
+
+    Vector2 textSize = MeasureTextEx(font, text, fontSize, spacing);
+
+    float x = (wWidth - textSize.x)/2;
+    float y = (40 + textSize.y)/2;
+
+    DrawTextEx(font, text, {x, y}, fontSize, spacing, BLACK);
+}
+
 void Game::Draw() {
     BeginDrawing();
 
@@ -44,6 +61,7 @@ void Game::Draw() {
             DrawRectangleRec(area.rec, area.color);
         }
         song->Draw();
+        DrawScore();
     
     EndDrawing();
 }

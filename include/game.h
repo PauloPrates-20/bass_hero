@@ -17,9 +17,10 @@ public:
     void Loop();
 
 private:
+    void DrawScore();
     void Draw();
     void Update();
     std::unique_ptr<Song> song;
-    NoteArea areas[4];
+    NoteArea areas[STRING_COUNT];
     int score;
 };
