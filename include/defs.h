@@ -6,3 +6,11 @@ inline constexpr const char *wTitle = "BASS HERO";
 
 inline constexpr const int lines = 4;
 inline constexpr int noteWidth = (float)wWidth/lines;
+
+enum BassString {
+    STRING_E,
+    STRING_A,
+    STRING_D,
+    STRING_G,
+    STRING_COUNT,
+};

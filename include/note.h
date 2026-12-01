@@ -1,23 +1,17 @@
 #pragma once
 
 #include <raylib.h>
-
-enum BassString {
-    STRING_E,
-    STRING_A,
-    STRING_D,
-    STRING_G,
-    STRING_COUNT,
-};
+#include "defs.h"
 
 class Note {
 public:
-    Note(int beat, float duration, BassString string);
+    Note(int _beat, float _speed, BassString _string);
     void Draw();
     void Update();
 
-    float x, y, duration;
+    BassString string;
+    float speed;
     int beat;
-    KeyboardKey key;
+    Rectangle bounds;
     Color tint;
 };

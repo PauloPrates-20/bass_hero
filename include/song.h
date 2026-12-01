@@ -1,7 +1,9 @@
 #pragma once
 
 #include <raylib.h>
-#include <vector>
+#include <array>
+#include <deque>
+#include "defs.h"
 #include "note.h"
 class Song {
 public:
@@ -11,7 +13,7 @@ public:
     void Draw();
 
 private:
-    int beat;
-    std::vector<Note> notes;
+    int beat, bpm;
+    std::array<std::deque<Note>, STRING_COUNT> notes;
     Music audio;
 };

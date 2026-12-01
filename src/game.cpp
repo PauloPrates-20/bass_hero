@@ -20,10 +20,10 @@ Game::Game() {
     alphaYellow.a = 127;
     alphaBlue.a = 127;
     // Rectangles
-    areas[0] = NoteArea{Rectangle{0*noteWidth, wHeight - noteWidth, noteWidth, noteWidth}, alphaGreen};
-    areas[1] = NoteArea{Rectangle{1*noteWidth, wHeight - noteWidth, noteWidth, noteWidth}, alphaRed};
-    areas[2] = NoteArea{Rectangle{2*noteWidth, wHeight - noteWidth, noteWidth, noteWidth}, alphaYellow};
-    areas[3] = NoteArea{Rectangle{3*noteWidth, wHeight - noteWidth, noteWidth, noteWidth}, alphaBlue};
+    areas[0] = NoteArea{Rectangle{0*noteWidth, wHeight - noteWidth, noteWidth, noteWidth}, alphaGreen, KEY_A};
+    areas[1] = NoteArea{Rectangle{1*noteWidth, wHeight - noteWidth, noteWidth, noteWidth}, alphaRed, KEY_S};
+    areas[2] = NoteArea{Rectangle{2*noteWidth, wHeight - noteWidth, noteWidth, noteWidth}, alphaYellow, KEY_J};
+    areas[3] = NoteArea{Rectangle{3*noteWidth, wHeight - noteWidth, noteWidth, noteWidth}, alphaBlue, KEY_K};
 }
 
 void Game::Loop() {
@@ -40,7 +40,7 @@ void Game::Draw() {
 
         ClearBackground(RAYWHITE);
 
-        for(auto area : areas) {
+        for(auto &area : areas) {
             DrawRectangleRec(area.rec, area.color);
         }
         song->Draw();
@@ -49,5 +49,14 @@ void Game::Draw() {
 }
 
 void Game::Update() {
+    for(auto &area : areas) {
+        if(IsKeyDown(area.key)) {
+            area.color.a = 255;
+            if(IsKeyPressed(area.key)) {
+            }
+        } else {
+            area.color.a = 127;
+        }
+    }
     song->Update();
 }

@@ -3,25 +3,30 @@
 Song::Song()
     : beat(0)
 {
+    float speed = 2.0f;
     audio = LoadMusicStream("assets/song.mp3");
 
-    notes.push_back(Note(0, 2, STRING_E));
-    notes.push_back(Note(0, 1, STRING_A));
-    notes.push_back(Note(0, 1/2.0, STRING_D));
-    notes.push_back(Note(0, 4, STRING_G));
+    notes[STRING_E].emplace_back(Note(0, speed, STRING_E));
+    notes[STRING_A].emplace_back(Note(2, speed, STRING_A));
+    notes[STRING_D].emplace_back(Note(4, speed, STRING_D));
+    notes[STRING_G].emplace_back(Note(6, speed, STRING_G));
 }
 
 void Song::Update() {
     UpdateMusicStream(audio);
 
-    for(auto &note : notes) {
-        note.Update();
+    for(auto &queue : notes) {
+        for(auto &note : queue) {
+            note.Update();
+        }
     }
 }
 
 void Song::Draw() {
-    for(auto &note : notes) {
-        note.Draw();
+    for(auto &queue : notes) {
+        for(auto &note : queue) {
+            note.Draw();
+        }
     }
 }
 
