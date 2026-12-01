@@ -27,7 +27,8 @@ set(SOURCES
     src/main.cpp
     src/game.cpp
     src/note.cpp
-    src/song.cpp)
+    src/song.cpp
+    src/noteFactory.cpp)
   
 add_executable(${PROJECT_NAME} ${SOURCES})
 target_include_directories(${PROJECT_NAME} PUBLIC include/)
