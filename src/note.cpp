@@ -1,4 +1,5 @@
 #include "note.h"
+#include "defs.h"
 
 Note::Note(int _beat, float _duration, BassString string)
     : beat(_beat), duration(_duration), y(0)
@@ -28,7 +29,8 @@ Note::Note(int _beat, float _duration, BassString string)
 }
 
 void Note::Draw() {
-    DrawRectangle(x*10, y, 10, 10, tint);
+    const float padding = noteWidth*0.1f;
+    DrawRectangle(x*noteWidth + padding/2, y, noteWidth - padding, noteWidth, tint);
 }
 
 void Note::Update() {
