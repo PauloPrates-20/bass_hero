@@ -5,7 +5,7 @@ Note::Note(float _beat, float _speed, BassString _string)
     : beat(_beat), speed(_speed), string(_string)
 {
     float padding = noteWidth*0.2f;
-    float y = -beat*noteWidth;
+    float y = -beat*pixelsPerBeat;
     bounds = Rectangle{(float)string*noteWidth + padding/2, y + padding/2, noteWidth - padding, noteWidth - padding};
 
     switch(string) {

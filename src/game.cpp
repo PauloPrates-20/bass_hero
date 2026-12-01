@@ -30,11 +30,11 @@ Game::Game()
 }
 
 void Game::Loop() {
-    if(GetTime() >= 1.0f && IsMusicStreamPlaying(song->audio)) {
-        song->Play();
-    }
-    
     while(!WindowShouldClose()) {
+        if(GetTime() >= 1.0f && !IsMusicStreamPlaying(song->audio)) {
+            song->Play();
+        }
+
         Update();
         Draw();
     }

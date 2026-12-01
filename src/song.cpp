@@ -6,7 +6,7 @@ Song::Song()
 {
     float secondsPerBeat = 60.f/bpm;
     float framesPerBeat = secondsPerBeat * 60.0f;
-    float speed = (wHeight - noteWidth)/framesPerBeat;
+    float speed = pixelsPerBeat/framesPerBeat;
     audio = LoadMusicStream("assets/song.mp3");
     audio.looping = false;
 
