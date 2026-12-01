@@ -6,10 +6,10 @@ Song::Song()
     float speed = 2.0f;
     audio = LoadMusicStream("assets/song.mp3");
 
-    notes[STRING_E].emplace_back(Note(0, speed, STRING_E));
-    notes[STRING_A].emplace_back(Note(2, speed, STRING_A));
-    notes[STRING_D].emplace_back(Note(4, speed, STRING_D));
-    notes[STRING_G].emplace_back(Note(6, speed, STRING_G));
+    notes[STRING_E].emplace_back(0, speed, STRING_E);
+    notes[STRING_A].emplace_back(2, speed, STRING_A);
+    notes[STRING_D].emplace_back(4, speed, STRING_D);
+    notes[STRING_G].emplace_back(6, speed, STRING_G);
 }
 
 int Song::Update() {
@@ -36,7 +36,7 @@ bool Song::Hit(BassString string, Rectangle area) {
     if(queue.empty() || !CheckCollisionRecs(queue.front().bounds, area)) {
         return false;
     }
-    
+
     queue.pop_front();
     return true;
 }
