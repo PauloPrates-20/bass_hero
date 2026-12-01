@@ -67,14 +67,18 @@ void Game::Draw() {
 }
 
 void Game::Update() {
-    for(auto &area : areas) {
-        if(IsKeyDown(area.key)) {
-            area.color.a = 255;
-            if(IsKeyPressed(area.key)) {
+    for(int i = 0; i < STRING_COUNT; i++) {
+        if(IsKeyDown(areas[i].key)) {
+            areas[i].color.a = 255;
+            
+            if(IsKeyPressed(areas[i].key)) {
+                bool hit = song->Hit(static_cast<BassString>(i), areas[i].rec);
+                score += hit? 1 : -1;
             }
         } else {
-            area.color.a = 127;
+            areas[i].color.a = 127;
         }
     }
-    song->Update();
+    
+    score -= song->Update();
 }

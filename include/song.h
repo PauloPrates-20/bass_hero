@@ -8,7 +8,8 @@ class Song {
 public:
     Song();
     void Play();
-    void Update();
+    int Update();
+    bool Hit(BassString string, Rectangle area);
     void Draw();
 
 private:

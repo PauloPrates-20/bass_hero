@@ -12,14 +12,33 @@ Song::Song()
     notes[STRING_G].emplace_back(Note(6, speed, STRING_G));
 }
 
-void Song::Update() {
+int Song::Update() {
     UpdateMusicStream(audio);
 
+    int missed = 0;
     for(auto &queue : notes) {
         for(auto &note : queue) {
             note.Update();
         }
+
+        while(!queue.empty() && queue.front().bounds.y >= wHeight) {
+            queue.pop_front();
+            missed++;
+        }
     }
+
+    return missed;
+}
+
+bool Song::Hit(BassString string, Rectangle area) {
+    auto &queue = notes[string];
+
+    if(queue.empty() || !CheckCollisionRecs(queue.front().bounds, area)) {
+        return false;
+    }
+    
+    queue.pop_front();
+    return true;
 }
 
 void Song::Draw() {
