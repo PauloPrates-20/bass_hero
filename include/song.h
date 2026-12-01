@@ -1,7 +1,7 @@
 #pragma once
 
 #include <raylib.h>
-#include <deque>
+#include "noteFactory.h"
 #include "defs.h"
 #include "note.h"
 class Song {
@@ -15,5 +15,5 @@ public:
 
 private:
     int beat, bpm;
-    std::deque<Note> notes[STRING_COUNT];
+    NoteChart notes;
 };

@@ -1,4 +1,5 @@
 #include "song.h"
+#include "noteFactory.h"
 
 Song::Song()
     : beat(0), bpm(75)
@@ -9,10 +10,7 @@ Song::Song()
     audio = LoadMusicStream("assets/song.mp3");
     audio.looping = false;
 
-    notes[STRING_E].emplace_back(0, speed, STRING_E);
-    notes[STRING_A].emplace_back(2, speed, STRING_A);
-    notes[STRING_D].emplace_back(4, speed, STRING_D);
-    notes[STRING_G].emplace_back(6, speed, STRING_G);
+    notes = Luz(speed);
 }
 
 int Song::Update() {
