@@ -1,15 +1,17 @@
 #pragma once
 
 #include <raylib.h>
+#include <vector>
 #include "note.h"
 class Song {
 public:
-    Song(Note notes, const char *audioPath);
+    Song();
     void Play();
     void Update();
     void Draw();
 
 private:
-    Note notes;
+    int beat;
+    std::vector<Note> notes;
     Music audio;
 };

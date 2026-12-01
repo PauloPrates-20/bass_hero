@@ -10,6 +10,8 @@ Game::Game() {
 }
 
 void Game::Loop() {
+    // song->Play();
+    
     while(!WindowShouldClose()) {
         Update();
         Draw();
