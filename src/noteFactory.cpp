@@ -7,9 +7,24 @@ NoteChart Luz(float speed) {
     notes[STRING_E].emplace_back(2, speed, STRING_E);
     notes[STRING_A].emplace_back(4, speed, STRING_A);
     notes[STRING_A].emplace_back(4.5f, speed, STRING_A);
-    notes[STRING_A].emplace_back(6, speed, STRING_A);
-    notes[STRING_G].emplace_back(7, speed, STRING_G);
+    notes[STRING_A].emplace_back(5.5f, speed, STRING_A);
+    notes[STRING_G].emplace_back(6, speed, STRING_G);
     notes[STRING_G].emplace_back(7.5f, speed, STRING_G);
-
+    notes[STRING_A].emplace_back(8, speed, STRING_A);
+    notes[STRING_A].emplace_back(9.5f, speed, STRING_A);
+    notes[STRING_D].emplace_back(10, speed, STRING_D);
+    notes[STRING_D].emplace_back(11.5f, speed, STRING_D);
+    notes[STRING_A].emplace_back(12, speed, STRING_A);
+    notes[STRING_A].emplace_back(13.5f, speed, STRING_A);
+    notes[STRING_G].emplace_back(14, speed, STRING_G);
+    notes[STRING_G].emplace_back(15.5f, speed, STRING_G);
+    notes[STRING_D].emplace_back(16, speed, STRING_D);
+    notes[STRING_D].emplace_back(17.5f, speed, STRING_D);
+    notes[STRING_A].emplace_back(18, speed, STRING_A);
+    notes[STRING_A].emplace_back(19.5f, speed, STRING_A);
+    notes[STRING_E].emplace_back(20, speed, STRING_E);
+    notes[STRING_G].emplace_back(21, speed, STRING_G);
+    notes[STRING_E].emplace_back(22, speed, STRING_E);
+    
     return notes;
 }
