@@ -34,6 +34,14 @@ NoteChart Luz(float speed) {
     notes[STRING_A].emplace_back(30, speed, STRING_A);
     notes[STRING_D].emplace_back(31, speed, STRING_D);
     notes[STRING_G].emplace_back(32, speed, STRING_G);
+    notes[STRING_G].emplace_back(33.5f, speed, STRING_G);
+    notes[STRING_A].emplace_back(34, speed, STRING_A);
+    notes[STRING_A].emplace_back(35.5f, speed, STRING_A);
+    notes[STRING_E].emplace_back(36, speed, STRING_E);
+    notes[STRING_E].emplace_back(37.5f, speed, STRING_E);
+    notes[STRING_A].emplace_back(38, speed, STRING_A);
+    notes[STRING_D].emplace_back(39, speed, STRING_D);
+    notes[STRING_G].emplace_back(40, speed, STRING_G);
     
     return notes;
 }

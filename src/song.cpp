@@ -2,7 +2,7 @@
 #include "noteFactory.h"
 
 Song::Song()
-    : beat(0), bpm(75)
+    : beat(0), bpm(74)
 {
     float secondsPerBeat = 60.f/bpm;
     float framesPerBeat = secondsPerBeat * 60.0f;
