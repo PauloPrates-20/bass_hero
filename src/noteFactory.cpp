@@ -3,64 +3,149 @@
 NoteChart Luz(float speed) {
     NoteChart notes;
     
-    notes[STRING_A].emplace_back(0, speed, STRING_A);
-    notes[STRING_E].emplace_back(2, speed, STRING_E);
-    notes[STRING_A].emplace_back(4, speed, STRING_A);
-    notes[STRING_A].emplace_back(4.5f, speed, STRING_A);
-    notes[STRING_A].emplace_back(5.5f, speed, STRING_A);
-    notes[STRING_G].emplace_back(6, speed, STRING_G);
-    notes[STRING_G].emplace_back(7.5f, speed, STRING_G);
-    notes[STRING_A].emplace_back(8, speed, STRING_A);
-    notes[STRING_A].emplace_back(9.5f, speed, STRING_A);
-    notes[STRING_D].emplace_back(10, speed, STRING_D);
-    notes[STRING_D].emplace_back(11.5f, speed, STRING_D);
-    notes[STRING_A].emplace_back(12, speed, STRING_A);
-    notes[STRING_A].emplace_back(13.5f, speed, STRING_A);
-    notes[STRING_G].emplace_back(14, speed, STRING_G);
-    notes[STRING_G].emplace_back(15.5f, speed, STRING_G);
-    notes[STRING_D].emplace_back(16, speed, STRING_D);
-    notes[STRING_D].emplace_back(17.5f, speed, STRING_D);
-    notes[STRING_A].emplace_back(18, speed, STRING_A);
-    notes[STRING_A].emplace_back(19.5f, speed, STRING_A);
-    notes[STRING_E].emplace_back(20, speed, STRING_E);
-    notes[STRING_E].emplace_back(22, speed, STRING_E);
-    notes[STRING_A].emplace_back(23.5f, speed, STRING_A);
-    notes[STRING_G].emplace_back(24, speed, STRING_G);
-    notes[STRING_G].emplace_back(25.5f, speed, STRING_G);
-    notes[STRING_E].emplace_back(26, speed, STRING_E);
-    notes[STRING_E].emplace_back(28, speed, STRING_E);
-    notes[STRING_A].emplace_back(28.5f, speed, STRING_A);
-    notes[STRING_E].emplace_back(29.5f, speed, STRING_E);
-    notes[STRING_A].emplace_back(30, speed, STRING_A);
-    notes[STRING_D].emplace_back(31, speed, STRING_D);
-    notes[STRING_G].emplace_back(32, speed, STRING_G);
-    notes[STRING_G].emplace_back(33.5f, speed, STRING_G);
-    notes[STRING_A].emplace_back(34, speed, STRING_A);
-    notes[STRING_A].emplace_back(35.5f, speed, STRING_A);
-    notes[STRING_E].emplace_back(36, speed, STRING_E);
-    notes[STRING_E].emplace_back(37.5f, speed, STRING_E);
-    notes[STRING_A].emplace_back(38, speed, STRING_A);
-    notes[STRING_D].emplace_back(39, speed, STRING_D);
-    notes[STRING_G].emplace_back(40, speed, STRING_G);
-    notes[STRING_G].emplace_back(41.5f, speed, STRING_G);
-    notes[STRING_A].emplace_back(42, speed, STRING_A);
-    notes[STRING_A].emplace_back(43.5f, speed, STRING_A);
-    notes[STRING_E].emplace_back(44, speed, STRING_E);
-    notes[STRING_E].emplace_back(45.5f, speed, STRING_E);
-    notes[STRING_A].emplace_back(46, speed, STRING_A);
-    notes[STRING_D].emplace_back(47, speed, STRING_D);
-    notes[STRING_E].emplace_back(48, speed, STRING_E);
-    notes[STRING_E].emplace_back(48.5f, speed, STRING_E);
-    notes[STRING_E].emplace_back(49.5f, speed, STRING_E);
-    notes[STRING_A].emplace_back(50, speed, STRING_A);
-    notes[STRING_A].emplace_back(50.5f, speed, STRING_A);
-    notes[STRING_A].emplace_back(51.5f, speed, STRING_A);
-    notes[STRING_D].emplace_back(52, speed, STRING_D);
-    notes[STRING_D].emplace_back(52.5f, speed, STRING_D);
-    notes[STRING_D].emplace_back(53.5f, speed, STRING_D);
-    notes[STRING_G].emplace_back(54, speed, STRING_G);
-    notes[STRING_A].emplace_back(56, speed, STRING_A);
-    notes[STRING_E].emplace_back(58, speed, STRING_E);
-    
+    notes[STRING_A].emplace_back(0, speed, STRING_A);       //   1
+    notes[STRING_E].emplace_back(2, speed, STRING_E);       //   2
+    notes[STRING_A].emplace_back(4, speed, STRING_A);       //   3
+    notes[STRING_A].emplace_back(4.5f, speed, STRING_A);    //   4
+    notes[STRING_A].emplace_back(5.5f, speed, STRING_A);    //   5
+    notes[STRING_G].emplace_back(6, speed, STRING_G);       //   6
+    notes[STRING_G].emplace_back(7.5f, speed, STRING_G);    //   7
+    notes[STRING_A].emplace_back(8, speed, STRING_A);       //   8
+    notes[STRING_A].emplace_back(9.5f, speed, STRING_A);    //   9
+    notes[STRING_D].emplace_back(10, speed, STRING_D);      //  10
+    notes[STRING_D].emplace_back(11.5f, speed, STRING_D);   //  11
+    notes[STRING_A].emplace_back(12, speed, STRING_A);      //  12
+    notes[STRING_A].emplace_back(13.5f, speed, STRING_A);   //  13
+    notes[STRING_G].emplace_back(14, speed, STRING_G);      //  14
+    notes[STRING_G].emplace_back(15.5f, speed, STRING_G);   //  15
+    notes[STRING_D].emplace_back(16, speed, STRING_D);      //  16
+    notes[STRING_D].emplace_back(17.5f, speed, STRING_D);   //  17
+    notes[STRING_A].emplace_back(18, speed, STRING_A);      //  18
+    notes[STRING_A].emplace_back(19.5f, speed, STRING_A);   //  19
+    notes[STRING_E].emplace_back(20, speed, STRING_E);      //  20
+    notes[STRING_E].emplace_back(22, speed, STRING_E);      //  21
+    notes[STRING_A].emplace_back(23.5f, speed, STRING_A);   //  22
+    notes[STRING_G].emplace_back(24, speed, STRING_G);      //  23
+    notes[STRING_G].emplace_back(25.5f, speed, STRING_G);   //  24
+    notes[STRING_E].emplace_back(26, speed, STRING_E);      //  25
+    notes[STRING_E].emplace_back(27.5, speed, STRING_E);    //  26
+    notes[STRING_A].emplace_back(28, speed, STRING_A);      //  27
+    notes[STRING_E].emplace_back(29.5f, speed, STRING_E);   //  28
+    notes[STRING_A].emplace_back(30, speed, STRING_A);      //  29
+    notes[STRING_D].emplace_back(31, speed, STRING_D);      //  30
+    notes[STRING_G].emplace_back(32, speed, STRING_G);      //  31
+    notes[STRING_G].emplace_back(33.5f, speed, STRING_G);   //  32
+    notes[STRING_A].emplace_back(34, speed, STRING_A);      //  33
+    notes[STRING_A].emplace_back(35.5f, speed, STRING_A);   //  34
+    notes[STRING_E].emplace_back(36, speed, STRING_E);      //  35
+    notes[STRING_E].emplace_back(37.5f, speed, STRING_E);   //  36
+    notes[STRING_A].emplace_back(38, speed, STRING_A);      //  37
+    notes[STRING_D].emplace_back(39, speed, STRING_D);      //  38
+    notes[STRING_G].emplace_back(40, speed, STRING_G);      //  39
+    notes[STRING_G].emplace_back(41.5f, speed, STRING_G);   //  40
+    notes[STRING_A].emplace_back(42, speed, STRING_A);      //  41
+    notes[STRING_A].emplace_back(43.5f, speed, STRING_A);   //  42
+    notes[STRING_E].emplace_back(44, speed, STRING_E);      //  43
+    notes[STRING_E].emplace_back(45.5f, speed, STRING_E);   //  44
+    notes[STRING_A].emplace_back(46, speed, STRING_A);      //  45
+    notes[STRING_D].emplace_back(47, speed, STRING_D);      //  46
+    notes[STRING_E].emplace_back(48, speed, STRING_E);      //  47
+    notes[STRING_E].emplace_back(48.5f, speed, STRING_E);   //  48
+    notes[STRING_E].emplace_back(49.5f, speed, STRING_E);   //  49
+    notes[STRING_A].emplace_back(50, speed, STRING_A);      //  50
+    notes[STRING_A].emplace_back(50.5f, speed, STRING_A);   //  51
+    notes[STRING_A].emplace_back(51.5f, speed, STRING_A);   //  52
+    notes[STRING_D].emplace_back(52, speed, STRING_D);      //  53
+    notes[STRING_D].emplace_back(52.5f, speed, STRING_D);   //  54
+    notes[STRING_D].emplace_back(53.5f, speed, STRING_D);   //  55
+    notes[STRING_G].emplace_back(54, speed, STRING_G);      //  56
+    notes[STRING_A].emplace_back(56, speed, STRING_A);      //  57
+    notes[STRING_E].emplace_back(58, speed, STRING_E);      //  58
+    notes[STRING_A].emplace_back(60, speed, STRING_A);      //  59
+    notes[STRING_A].emplace_back(61.5f, speed, STRING_A);   //  60
+    notes[STRING_G].emplace_back(62, speed, STRING_G);      //  61
+    notes[STRING_G].emplace_back(63.5f, speed, STRING_G);   //  62
+    notes[STRING_A].emplace_back(64, speed, STRING_A);      //  63
+    notes[STRING_A].emplace_back(65.5f, speed, STRING_A);   //  64
+    notes[STRING_D].emplace_back(66, speed, STRING_D);      //  65
+    notes[STRING_D].emplace_back(67.5f, speed, STRING_D);   //  66
+    notes[STRING_E].emplace_back(68, speed, STRING_E);      //  67
+    notes[STRING_E].emplace_back(69.5f, speed, STRING_E);   //  68
+    notes[STRING_A].emplace_back(70, speed, STRING_A);      //  69
+    notes[STRING_A].emplace_back(71.5f, speed, STRING_A);   //  70
+    notes[STRING_D].emplace_back(72, speed, STRING_D);      //  71
+    notes[STRING_D].emplace_back(73.5f, speed, STRING_D);   //  72
+    notes[STRING_G].emplace_back(74, speed, STRING_G);      //  73
+    notes[STRING_A].emplace_back(76, speed, STRING_A);      //  74
+    notes[STRING_A].emplace_back(77.5f, speed, STRING_A);   //  75
+    notes[STRING_G].emplace_back(78, speed, STRING_G);      //  76
+    notes[STRING_G].emplace_back(79.5f, speed, STRING_G);   //  77
+    notes[STRING_A].emplace_back(80, speed, STRING_A);      //  78
+    notes[STRING_A].emplace_back(81.5f, speed, STRING_A);   //  79
+    notes[STRING_D].emplace_back(82, speed, STRING_D);      //  80
+    notes[STRING_D].emplace_back(83.5f, speed, STRING_D);   //  81
+    notes[STRING_A].emplace_back(84, speed, STRING_A);      //  82
+    notes[STRING_A].emplace_back(85.5f, speed, STRING_A);   //  83
+    notes[STRING_G].emplace_back(86, speed, STRING_G);      //  84
+    notes[STRING_G].emplace_back(87.5f, speed, STRING_G);   //  85
+    notes[STRING_D].emplace_back(88, speed, STRING_D);      //  86
+    notes[STRING_D].emplace_back(89.5f, speed, STRING_D);   //  87
+    notes[STRING_A].emplace_back(90, speed, STRING_A);      //  88
+    notes[STRING_A].emplace_back(91.5f, speed, STRING_A);   //  89
+    notes[STRING_E].emplace_back(92, speed, STRING_E);      //  90
+    notes[STRING_E].emplace_back(94, speed, STRING_E);      //  91
+    notes[STRING_A].emplace_back(95.5f, speed, STRING_A);   //  92
+    notes[STRING_G].emplace_back(96, speed, STRING_G);      //  93
+    notes[STRING_G].emplace_back(97.5f, speed, STRING_G);   //  94
+    notes[STRING_E].emplace_back(98, speed, STRING_E);      //  95
+    notes[STRING_E].emplace_back(99.5, speed, STRING_E);    //  96
+    notes[STRING_A].emplace_back(100, speed, STRING_A);     //  97
+    notes[STRING_E].emplace_back(101.5f, speed, STRING_E);  //  98
+    notes[STRING_A].emplace_back(102, speed, STRING_A);     //  99
+    notes[STRING_D].emplace_back(103, speed, STRING_D);     //  100
+    notes[STRING_G].emplace_back(104, speed, STRING_G);     //  101
+    notes[STRING_G].emplace_back(105.5f, speed, STRING_G);  //  102
+    notes[STRING_A].emplace_back(106, speed, STRING_A);     //  103
+    notes[STRING_A].emplace_back(107.5f, speed, STRING_A);  //  104
+    notes[STRING_E].emplace_back(108, speed, STRING_E);     //  105
+    notes[STRING_E].emplace_back(109.5f, speed, STRING_E);  //  106
+    notes[STRING_A].emplace_back(110, speed, STRING_A);     //  107
+    notes[STRING_D].emplace_back(111, speed, STRING_D);     //  108
+    notes[STRING_G].emplace_back(112, speed, STRING_G);     //  109
+    notes[STRING_G].emplace_back(113.5f, speed, STRING_G);  //  110
+    notes[STRING_A].emplace_back(114, speed, STRING_A);     //  111
+    notes[STRING_A].emplace_back(115.5f, speed, STRING_A);  //  112
+    notes[STRING_E].emplace_back(116, speed, STRING_E);     //  113
+    notes[STRING_E].emplace_back(117.5f, speed, STRING_E);  //  114
+    notes[STRING_A].emplace_back(118, speed, STRING_A);     //  115
+    notes[STRING_D].emplace_back(119, speed, STRING_D);     //  116
+    notes[STRING_E].emplace_back(120, speed, STRING_E);     //  117
+    notes[STRING_E].emplace_back(120.5f, speed, STRING_E);  //  118
+    notes[STRING_E].emplace_back(121.5f, speed, STRING_E);  //  119
+    notes[STRING_A].emplace_back(122, speed, STRING_A);     //  120
+    notes[STRING_A].emplace_back(122.5f, speed, STRING_A);  //  121
+    notes[STRING_A].emplace_back(123.5f, speed, STRING_A);  //  122
+    notes[STRING_D].emplace_back(124, speed, STRING_D);     //  123
+    notes[STRING_D].emplace_back(124.5f, speed, STRING_D);  //  124
+    notes[STRING_D].emplace_back(125.5f, speed, STRING_D);  //  125
+    notes[STRING_G].emplace_back(126, speed, STRING_G);     //  126
+    notes[STRING_A].emplace_back(128, speed, STRING_A);     //  127
+    notes[STRING_E].emplace_back(130, speed, STRING_E);     //  128
+    notes[STRING_A].emplace_back(132, speed, STRING_A);     //  129
+    notes[STRING_A].emplace_back(133.5f, speed, STRING_A);  //  130
+    notes[STRING_G].emplace_back(134, speed, STRING_G);     //  131
+    notes[STRING_G].emplace_back(135.5f, speed, STRING_G);  //  132
+    notes[STRING_A].emplace_back(136, speed, STRING_A);     //  133
+    notes[STRING_A].emplace_back(137.5f, speed, STRING_A);  //  134
+    notes[STRING_D].emplace_back(138, speed, STRING_D);     //  135
+    notes[STRING_D].emplace_back(139.5f, speed, STRING_D);  //  136
+    notes[STRING_E].emplace_back(140, speed, STRING_E);     //  137
+    notes[STRING_E].emplace_back(141.5f, speed, STRING_E);  //  138
+    notes[STRING_A].emplace_back(142, speed, STRING_A);     //  139
+    notes[STRING_A].emplace_back(143.5f, speed, STRING_A);  //  140
+    notes[STRING_D].emplace_back(144, speed, STRING_D);     //  141
+    notes[STRING_D].emplace_back(145.5f, speed, STRING_D);  //  142
+    notes[STRING_G].emplace_back(146, speed, STRING_G);     //  143
+
     return notes;
 }
